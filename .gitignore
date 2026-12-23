@@ -1,0 +1,14 @@
+# Datos de clientes: nunca se suben al repositorio público
+/clientes/*
+!/clientes/README.md
+
+# Claves y configuración personal
+.env
+.env.*
+CLAUDE.local.md
+.claude/settings.local.json
+
+# Archivos del sistema y dependencias
+.DS_Store
+Thumbs.db
+node_modules/
